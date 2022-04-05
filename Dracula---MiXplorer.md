@@ -1,6 +1,8 @@
 # Welcome to the MiXplorer wiki!
 
-- [Fix Themes](#Troubleshooting-themes)
+**Table of content**
+
+   - [Fix Themes](#Troubleshooting-themes)
 
 ## Troubleshooting themes
 
