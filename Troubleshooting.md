@@ -1,4 +1,4 @@
-## Theme not applying properly <a name="fixtheme"></a>
+## <a name="fixtheme"></a> Theme not applying properly
 
 1. Go to 3 vertical dots > select `Settings`
 
