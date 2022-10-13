@@ -1,4 +1,3 @@
-
 ## Table of content
 
-- [Fix Themes](#fixtheme)
+- [Fix theme](#fixtheme)
